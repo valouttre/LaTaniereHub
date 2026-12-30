@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/valouttre/LaTaniereHub/releases/download/v1.0.1/TaniereHubSetup.exe",
-  "sha256": "4649987d5d3532fb02d72d109a4f9f106e7fdf4ae057111bc45e93b23aea2650",
-  "notes": ""
+  "version": "1.0.2",
+  "url": "https://github.com/valouttre/LaTaniereHub/releases/download/v1.0.2/TaniereHubSetup.exe",
+  "sha256": "0c0353038f1b230530bcfb977baf92ec8dfa269ed68c9d78cd7605b60294efe6",
+  "notes": "# 🚀 Nouvelle mise à jour – Installateur YouTube\n\n### ✨ Améliorations\n- Amélioration du processus d'installation.\n- Intégration des outils nécessaires directement dans l'installateur.\n- Meilleure prise en charge du téléchargement des vidéos YouTube.\n- Optimisation de la préparation des composants nécessaires au fonctionnement de l'application.\n- Vérification de l'intégrité des fichiers pendant l'installation.\n\n### 📦 Installation\n- Installation simplifiée et automatisée.\n- Tous les composants nécessaires sont désormais inclus.\n- Aucune manipulation supplémentaire nécessaire après l'installation.\n\n### ⚠️ À savoir\nLa compatibilité des téléchargements dépend également des éventuelles modifications apportées par YouTube.\n\n**Merci d'utiliser notre application ! ❤️**"
 }
